@@ -1,12 +1,12 @@
 {
-  "updated_et": "2026-12-17 05:15:52 PM ET",
+  "updated_et": "2026-12-18 01:03:17 PM ET",
   "source": "Tradier production API",
   "symbol": "MRVL",
   "underlying": {
-    "last": 176.685,
-    "bid": 172.4,
-    "ask": 172.71,
-    "close": 176.685
+    "last": 174.56,
+    "bid": 174.52,
+    "ask": 174.6,
+    "close": null
   },
   "front_expiration": "2026-08-28",
   "back_expiration": "2026-09-04",
