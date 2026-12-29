@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-29 12:01 PM ET",
+  "updated_et": "2026-12-29 02:00 PM ET",
   "market_state": "OPEN",
   "option_data_source": "Tradier + yfinance fallback",
   "stock_v2_source": "Stock V2 canonical",
@@ -9,55 +9,55 @@
   "tickers": [
     {
       "ticker": "SOXL",
-      "price": 37.68,
-      "change_pct": -4.94
+      "price": 37.22,
+      "change_pct": -6.09
     },
     {
       "ticker": "LITE",
-      "price": 625.49,
-      "change_pct": -1.27
+      "price": 624.66,
+      "change_pct": -1.4
     },
     {
       "ticker": "AAOI",
-      "price": 31.19,
-      "change_pct": -2.07
+      "price": 30.93,
+      "change_pct": -2.89
     },
     {
       "ticker": "MRVL",
-      "price": 159.35,
-      "change_pct": -1.58
+      "price": 159.38,
+      "change_pct": -1.56
     },
     {
       "ticker": "MU",
-      "price": 724.25,
-      "change_pct": -2.95
+      "price": 714.2,
+      "change_pct": -4.3
     },
     {
       "ticker": "AVGO",
-      "price": 402.21,
-      "change_pct": -0.47
+      "price": 399.26,
+      "change_pct": -1.2
     },
     {
       "ticker": "IREN",
-      "price": 14.14,
-      "change_pct": 1.2
+      "price": 14.07,
+      "change_pct": 0.72
     },
     {
       "ticker": "DRAM",
-      "price": 39.21,
-      "change_pct": -1.9
+      "price": 38.97,
+      "change_pct": -2.5
     },
     {
       "ticker": "SMH",
-      "price": 445.79,
-      "change_pct": -1.35
+      "price": 444.05,
+      "change_pct": -1.73
     }
   ],
   "ranking": [
     {
       "ticker": "SOXL",
-      "price": 37.68,
-      "change_pct": -4.94,
+      "price": 37.22,
+      "change_pct": -6.09,
       "decision": "NO TRADE",
       "decision_reason": "Underlying Long-Term Rating is AVOID; short-put SELL requires BUY or STRONG BUY.",
       "score": 0,
@@ -97,17 +97,17 @@
         "event": 0
       },
       "stabilizing": false,
-      "return_3d_pct": -5.92,
+      "return_3d_pct": -7.05,
       "reconciliation": "SOXL: Long-Term AVOID / Entry WAIT \u2192 Put NO TRADE. Underlying Long-Term Rating is AVOID; short-put SELL requires BUY or STRONG BUY.",
       "trigger": "Nearest support $30.45; require stable/reclaiming tape before entry.",
       "risk": "3x daily leverage and volatility drag.",
-      "note": "Adjusted 45-day swing $24.61 \u2192 $59.66; EMA20 $40.57",
+      "note": "Adjusted 45-day swing $24.61 \u2192 $59.66; EMA20 $40.53",
       "expiration_selection": {}
     },
     {
       "ticker": "LITE",
-      "price": 625.49,
-      "change_pct": -1.27,
+      "price": 624.66,
+      "change_pct": -1.4,
       "decision": "WAIT",
       "decision_reason": "Long-term ownership gate passes, but no suitable monthly put quote is available.",
       "score": 0,
@@ -147,17 +147,17 @@
         "event": 0
       },
       "stabilizing": true,
-      "return_3d_pct": -2.87,
+      "return_3d_pct": -3.0,
       "reconciliation": "LITE: Long-Term BUY / Entry WAIT \u2192 Put WAIT. Long-term ownership gate passes, but no suitable monthly put quote is available.",
       "trigger": "Nearest support $552.52; require stable/reclaiming tape before entry.",
       "risk": "Gap risk and volatility expansion.",
-      "note": "Adjusted 45-day swing $430.24 \u2192 $978.40; EMA20 $620.92",
+      "note": "Adjusted 45-day swing $430.24 \u2192 $978.40; EMA20 $620.84",
       "expiration_selection": {}
     },
     {
       "ticker": "AAOI",
-      "price": 31.19,
-      "change_pct": -2.07,
+      "price": 30.93,
+      "change_pct": -2.89,
       "decision": "NO TRADE",
       "decision_reason": "Underlying Long-Term Rating is HOLD; short-put SELL requires BUY or STRONG BUY.",
       "score": 0,
@@ -197,17 +197,17 @@
         "event": 0
       },
       "stabilizing": true,
-      "return_3d_pct": -3.56,
+      "return_3d_pct": -4.36,
       "reconciliation": "AAOI: Long-Term HOLD / Entry WAIT \u2192 Put NO TRADE. Underlying Long-Term Rating is HOLD; short-put SELL requires BUY or STRONG BUY.",
       "trigger": "Nearest support $33.67; require stable/reclaiming tape before entry.",
       "risk": "Gap risk and volatility expansion.",
-      "note": "Adjusted 45-day swing $30.06 \u2192 $48.22; EMA20 $35.98",
+      "note": "Adjusted 45-day swing $30.06 \u2192 $48.22; EMA20 $35.95",
       "expiration_selection": {}
     },
     {
       "ticker": "MRVL",
-      "price": 159.35,
-      "change_pct": -1.58,
+      "price": 159.38,
+      "change_pct": -1.56,
       "decision": "WAIT",
       "decision_reason": "Long-term ownership gate passes, but no suitable monthly put quote is available.",
       "score": 0,
@@ -247,17 +247,17 @@
         "event": 0
       },
       "stabilizing": true,
-      "return_3d_pct": -3.18,
+      "return_3d_pct": -3.16,
       "reconciliation": "MRVL: Long-Term BUY / Entry WAIT \u2192 Put WAIT. Long-term ownership gate passes, but no suitable monthly put quote is available.",
       "trigger": "Nearest support $138.97; require stable/reclaiming tape before entry.",
       "risk": "Gap risk and volatility expansion.",
-      "note": "Adjusted 45-day swing $117.80 \u2192 $253.66; EMA20 $159.87",
+      "note": "Adjusted 45-day swing $117.80 \u2192 $253.66; EMA20 $159.88",
       "expiration_selection": {}
     },
     {
       "ticker": "MU",
-      "price": 724.25,
-      "change_pct": -2.95,
+      "price": 714.2,
+      "change_pct": -4.3,
       "decision": "WAIT",
       "decision_reason": "Long-term ownership gate passes, but no suitable monthly put quote is available.",
       "score": 0,
@@ -296,18 +296,18 @@
         "stabilization": 0,
         "event": 0
       },
-      "stabilizing": true,
-      "return_3d_pct": -6.05,
+      "stabilizing": false,
+      "return_3d_pct": -7.35,
       "reconciliation": "MU: Long-Term BUY / Entry FAIR \u2192 Put WAIT. Long-term ownership gate passes, but no suitable monthly put quote is available.",
       "trigger": "Nearest support $700.30; require stable/reclaiming tape before entry.",
       "risk": "Gap risk and volatility expansion.",
-      "note": "Adjusted 45-day swing $548.02 \u2192 $989.80; EMA20 $754.57",
+      "note": "Adjusted 45-day swing $548.02 \u2192 $989.80; EMA20 $753.61",
       "expiration_selection": {}
     },
     {
       "ticker": "AVGO",
-      "price": 402.21,
-      "change_pct": -0.47,
+      "price": 399.26,
+      "change_pct": -1.2,
       "decision": "WAIT",
       "decision_reason": "Long-term ownership gate passes, but no suitable monthly put quote is available.",
       "score": 0,
@@ -347,17 +347,17 @@
         "event": 0
       },
       "stabilizing": true,
-      "return_3d_pct": 0.64,
+      "return_3d_pct": -0.1,
       "reconciliation": "AVGO: Long-Term BUY / Entry WAIT \u2192 Put WAIT. Long-term ownership gate passes, but no suitable monthly put quote is available.",
       "trigger": "Nearest support $320.23; require stable/reclaiming tape before entry.",
       "risk": "Gap risk and volatility expansion.",
-      "note": "Adjusted 45-day swing $277.49 \u2192 $405.65; EMA20 $368.64",
+      "note": "Adjusted 45-day swing $277.49 \u2192 $405.65; EMA20 $368.36",
       "expiration_selection": {}
     },
     {
       "ticker": "IREN",
-      "price": 14.14,
-      "change_pct": 1.2,
+      "price": 14.07,
+      "change_pct": 0.72,
       "decision": "NO TRADE",
       "decision_reason": "Underlying Long-Term Rating is AVOID; short-put SELL requires BUY or STRONG BUY.",
       "score": 0,
@@ -397,17 +397,17 @@
         "event": 0
       },
       "stabilizing": true,
-      "return_3d_pct": 11.76,
+      "return_3d_pct": 11.23,
       "reconciliation": "IREN: Long-Term AVOID / Entry WAIT \u2192 Put NO TRADE. Underlying Long-Term Rating is AVOID; short-put SELL requires BUY or STRONG BUY.",
       "trigger": "Nearest support $12.68; require stable/reclaiming tape before entry.",
       "risk": "Gap risk and volatility expansion.",
-      "note": "Adjusted 45-day swing $11.07 \u2192 $22.46; EMA20 $14.01",
+      "note": "Adjusted 45-day swing $11.07 \u2192 $22.46; EMA20 $14.00",
       "expiration_selection": {}
     },
     {
       "ticker": "DRAM",
-      "price": 39.21,
-      "change_pct": -1.9,
+      "price": 38.97,
+      "change_pct": -2.5,
       "decision": "NO TRADE",
       "decision_reason": "Underlying Long-Term Rating is HOLD; short-put SELL requires BUY or STRONG BUY.",
       "score": 0,
@@ -447,19 +447,19 @@
         "event": 0
       },
       "stabilizing": true,
-      "return_3d_pct": -4.11,
+      "return_3d_pct": -4.7,
       "reconciliation": "DRAM: Long-Term HOLD / Entry WAIT \u2192 Put NO TRADE. Underlying Long-Term Rating is HOLD; short-put SELL requires BUY or STRONG BUY.",
       "trigger": "Nearest support $38.66; require stable/reclaiming tape before entry.",
       "risk": "ETF thematic/concentration risk.",
-      "note": "Adjusted 45-day swing $31.92 \u2192 $54.12; EMA20 $40.79",
+      "note": "Adjusted 45-day swing $31.92 \u2192 $54.12; EMA20 $40.76",
       "expiration_selection": {}
     }
   ],
   "analysis": [
     {
       "ticker": "SOXL",
-      "price": 37.68,
-      "change_pct": -4.94,
+      "price": 37.22,
+      "change_pct": -6.09,
       "decision": "NO TRADE",
       "decision_reason": "Underlying Long-Term Rating is AVOID; short-put SELL requires BUY or STRONG BUY.",
       "score": 0,
@@ -499,17 +499,17 @@
         "event": 0
       },
       "stabilizing": false,
-      "return_3d_pct": -5.92,
+      "return_3d_pct": -7.05,
       "reconciliation": "SOXL: Long-Term AVOID / Entry WAIT \u2192 Put NO TRADE. Underlying Long-Term Rating is AVOID; short-put SELL requires BUY or STRONG BUY.",
       "trigger": "Nearest support $30.45; require stable/reclaiming tape before entry.",
       "risk": "3x daily leverage and volatility drag.",
-      "note": "Adjusted 45-day swing $24.61 \u2192 $59.66; EMA20 $40.57",
+      "note": "Adjusted 45-day swing $24.61 \u2192 $59.66; EMA20 $40.53",
       "expiration_selection": {}
     },
     {
       "ticker": "LITE",
-      "price": 625.49,
-      "change_pct": -1.27,
+      "price": 624.66,
+      "change_pct": -1.4,
       "decision": "WAIT",
       "decision_reason": "Long-term ownership gate passes, but no suitable monthly put quote is available.",
       "score": 0,
@@ -549,17 +549,17 @@
         "event": 0
       },
       "stabilizing": true,
-      "return_3d_pct": -2.87,
+      "return_3d_pct": -3.0,
       "reconciliation": "LITE: Long-Term BUY / Entry WAIT \u2192 Put WAIT. Long-term ownership gate passes, but no suitable monthly put quote is available.",
       "trigger": "Nearest support $552.52; require stable/reclaiming tape before entry.",
       "risk": "Gap risk and volatility expansion.",
-      "note": "Adjusted 45-day swing $430.24 \u2192 $978.40; EMA20 $620.92",
+      "note": "Adjusted 45-day swing $430.24 \u2192 $978.40; EMA20 $620.84",
       "expiration_selection": {}
     },
     {
       "ticker": "AAOI",
-      "price": 31.19,
-      "change_pct": -2.07,
+      "price": 30.93,
+      "change_pct": -2.89,
       "decision": "NO TRADE",
       "decision_reason": "Underlying Long-Term Rating is HOLD; short-put SELL requires BUY or STRONG BUY.",
       "score": 0,
@@ -599,17 +599,17 @@
         "event": 0
       },
       "stabilizing": true,
-      "return_3d_pct": -3.56,
+      "return_3d_pct": -4.36,
       "reconciliation": "AAOI: Long-Term HOLD / Entry WAIT \u2192 Put NO TRADE. Underlying Long-Term Rating is HOLD; short-put SELL requires BUY or STRONG BUY.",
       "trigger": "Nearest support $33.67; require stable/reclaiming tape before entry.",
       "risk": "Gap risk and volatility expansion.",
-      "note": "Adjusted 45-day swing $30.06 \u2192 $48.22; EMA20 $35.98",
+      "note": "Adjusted 45-day swing $30.06 \u2192 $48.22; EMA20 $35.95",
       "expiration_selection": {}
     },
     {
       "ticker": "MRVL",
-      "price": 159.35,
-      "change_pct": -1.58,
+      "price": 159.38,
+      "change_pct": -1.56,
       "decision": "WAIT",
       "decision_reason": "Long-term ownership gate passes, but no suitable monthly put quote is available.",
       "score": 0,
@@ -649,17 +649,17 @@
         "event": 0
       },
       "stabilizing": true,
-      "return_3d_pct": -3.18,
+      "return_3d_pct": -3.16,
       "reconciliation": "MRVL: Long-Term BUY / Entry WAIT \u2192 Put WAIT. Long-term ownership gate passes, but no suitable monthly put quote is available.",
       "trigger": "Nearest support $138.97; require stable/reclaiming tape before entry.",
       "risk": "Gap risk and volatility expansion.",
-      "note": "Adjusted 45-day swing $117.80 \u2192 $253.66; EMA20 $159.87",
+      "note": "Adjusted 45-day swing $117.80 \u2192 $253.66; EMA20 $159.88",
       "expiration_selection": {}
     },
     {
       "ticker": "MU",
-      "price": 724.25,
-      "change_pct": -2.95,
+      "price": 714.2,
+      "change_pct": -4.3,
       "decision": "WAIT",
       "decision_reason": "Long-term ownership gate passes, but no suitable monthly put quote is available.",
       "score": 0,
@@ -698,18 +698,18 @@
         "stabilization": 0,
         "event": 0
       },
-      "stabilizing": true,
-      "return_3d_pct": -6.05,
+      "stabilizing": false,
+      "return_3d_pct": -7.35,
       "reconciliation": "MU: Long-Term BUY / Entry FAIR \u2192 Put WAIT. Long-term ownership gate passes, but no suitable monthly put quote is available.",
       "trigger": "Nearest support $700.30; require stable/reclaiming tape before entry.",
       "risk": "Gap risk and volatility expansion.",
-      "note": "Adjusted 45-day swing $548.02 \u2192 $989.80; EMA20 $754.57",
+      "note": "Adjusted 45-day swing $548.02 \u2192 $989.80; EMA20 $753.61",
       "expiration_selection": {}
     },
     {
       "ticker": "AVGO",
-      "price": 402.21,
-      "change_pct": -0.47,
+      "price": 399.26,
+      "change_pct": -1.2,
       "decision": "WAIT",
       "decision_reason": "Long-term ownership gate passes, but no suitable monthly put quote is available.",
       "score": 0,
@@ -749,17 +749,17 @@
         "event": 0
       },
       "stabilizing": true,
-      "return_3d_pct": 0.64,
+      "return_3d_pct": -0.1,
       "reconciliation": "AVGO: Long-Term BUY / Entry WAIT \u2192 Put WAIT. Long-term ownership gate passes, but no suitable monthly put quote is available.",
       "trigger": "Nearest support $320.23; require stable/reclaiming tape before entry.",
       "risk": "Gap risk and volatility expansion.",
-      "note": "Adjusted 45-day swing $277.49 \u2192 $405.65; EMA20 $368.64",
+      "note": "Adjusted 45-day swing $277.49 \u2192 $405.65; EMA20 $368.36",
       "expiration_selection": {}
     },
     {
       "ticker": "IREN",
-      "price": 14.14,
-      "change_pct": 1.2,
+      "price": 14.07,
+      "change_pct": 0.72,
       "decision": "NO TRADE",
       "decision_reason": "Underlying Long-Term Rating is AVOID; short-put SELL requires BUY or STRONG BUY.",
       "score": 0,
@@ -799,17 +799,17 @@
         "event": 0
       },
       "stabilizing": true,
-      "return_3d_pct": 11.76,
+      "return_3d_pct": 11.23,
       "reconciliation": "IREN: Long-Term AVOID / Entry WAIT \u2192 Put NO TRADE. Underlying Long-Term Rating is AVOID; short-put SELL requires BUY or STRONG BUY.",
       "trigger": "Nearest support $12.68; require stable/reclaiming tape before entry.",
       "risk": "Gap risk and volatility expansion.",
-      "note": "Adjusted 45-day swing $11.07 \u2192 $22.46; EMA20 $14.01",
+      "note": "Adjusted 45-day swing $11.07 \u2192 $22.46; EMA20 $14.00",
       "expiration_selection": {}
     },
     {
       "ticker": "DRAM",
-      "price": 39.21,
-      "change_pct": -1.9,
+      "price": 38.97,
+      "change_pct": -2.5,
       "decision": "NO TRADE",
       "decision_reason": "Underlying Long-Term Rating is HOLD; short-put SELL requires BUY or STRONG BUY.",
       "score": 0,
@@ -849,11 +849,11 @@
         "event": 0
       },
       "stabilizing": true,
-      "return_3d_pct": -4.11,
+      "return_3d_pct": -4.7,
       "reconciliation": "DRAM: Long-Term HOLD / Entry WAIT \u2192 Put NO TRADE. Underlying Long-Term Rating is HOLD; short-put SELL requires BUY or STRONG BUY.",
       "trigger": "Nearest support $38.66; require stable/reclaiming tape before entry.",
       "risk": "ETF thematic/concentration risk.",
-      "note": "Adjusted 45-day swing $31.92 \u2192 $54.12; EMA20 $40.79",
+      "note": "Adjusted 45-day swing $31.92 \u2192 $54.12; EMA20 $40.76",
       "expiration_selection": {}
     }
   ],
@@ -900,10 +900,10 @@
     }
   ],
   "smh": {
-    "price": 445.79,
+    "price": 444.05,
     "entries": [
       {
-        "zone": "$444\u2013$448",
+        "zone": "$442\u2013$446",
         "allocation": 20,
         "label": "starter only"
       },
